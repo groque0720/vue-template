@@ -1,0 +1,10 @@
+ignoredBuiltDependencies:
+  - esbuild
+  - vue-demi
+
+minimumReleaseAge: 1440
+
+minimumReleaseAgeExclude: null
+
+onlyBuiltDependencies:
+  - esbuild
